@@ -1,0 +1,14 @@
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\bin\Debug\net10.0\BinaryTranslatorX.exe
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\bin\Debug\net10.0\BinaryTranslatorX.deps.json
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\bin\Debug\net10.0\BinaryTranslatorX.runtimeconfig.json
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\bin\Debug\net10.0\BinaryTranslatorX.dll
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\bin\Debug\net10.0\BinaryTranslatorX.pdb
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\BinaryTranslatorX.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\BinaryTranslatorX.AssemblyInfoInputs.cache
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\BinaryTranslatorX.AssemblyInfo.cs
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\BinaryTranslatorX.csproj.CoreCompileInputs.cache
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\BinaryTranslatorX.dll
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\refint\BinaryTranslatorX.dll
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\BinaryTranslatorX.pdb
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\BinaryTranslatorX.genruntimeconfig.cache
+C:\Users\fUJITSU\OneDrive\Desktop\programs\C# folder\BinaryTranslatorX\obj\Debug\net10.0\ref\BinaryTranslatorX.dll
